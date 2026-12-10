@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.n52.project.enforce</groupId>
     <artifactId>cs-api-connector</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1-SNAPSHOT</version>
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
@@ -173,27 +173,27 @@
 		<dependency>
 			<groupId>org.n52.project.enforce</groupId>
 			<artifactId>geoquest-module</artifactId>
-	        <version>1.0.0</version>
+	        <version>1.0.1-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>org.n52.project.enforce</groupId>
 			<artifactId>cs3-db-model</artifactId>
-	        <version>1.0.0</version>
+	        <version>1.0.1-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>org.n52.project.enforce</groupId>
 			<artifactId>cs4-db-model</artifactId>
-	        <version>1.0.0</version>
+	        <version>1.0.1-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>org.n52.project.enforce</groupId>
 			<artifactId>cs5-module</artifactId>
-	        <version>1.0.0</version>
+	        <version>1.0.1-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>org.n52.project.enforce</groupId>
 			<artifactId>cs8-module</artifactId>
-	        <version>1.0.0</version>
+	        <version>1.0.1-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>org.apache.tomcat.embed</groupId>
@@ -211,16 +211,6 @@
 			<artifactId>tomcat-embed-websocket</artifactId>
 			<version>11.0.26</version>
 		</dependency>
-<!--		<dependency>-->
-<!--			<groupId>org.apache.poi</groupId>-->
-<!--			<artifactId>poi</artifactId>-->
-<!--			<version>5.3.0</version>-->
-<!--		</dependency>-->
-<!--		<dependency>-->
-<!--			<groupId>org.apache.poi</groupId>-->
-<!--			<artifactId>poi-ooxml</artifactId>-->
-<!--			<version>5.3.0</version>-->
-<!--		</dependency>-->
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-jpa</artifactId>
@@ -237,20 +227,11 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-actuator</artifactId>
 		</dependency>
-<!--		<dependency>-->
-<!--			<groupId>org.thymeleaf.extras</groupId>-->
-<!--			<artifactId>thymeleaf-extras-springsecurity6</artifactId>-->
-<!--		</dependency>-->
         <dependency>
             <groupId>org.openapitools</groupId>
             <artifactId>jackson-databind-nullable</artifactId>
             <version>0.2.1</version>
         </dependency>
-<!--        <dependency>-->
-<!--            <groupId>one.gfw</groupId>-->
-<!--            <artifactId>jakarta.annotation-api</artifactId>-->
-<!--            <version>2.1.1</version>-->
-<!--        </dependency>-->
         <dependency>
             <groupId>org.apache.httpcomponents</groupId>
             <version>4.5.14</version>
@@ -259,19 +240,13 @@
 		<dependency>
 			<groupId>org.webjars</groupId>
 			<artifactId>swagger-ui</artifactId>
-			<version>5.32.14</version>
+			<version>5.36.0</version>
 		</dependency>
         <dependency>
             <groupId>org.eclipse.angus</groupId>
             <artifactId>angus-activation</artifactId>
             <version>2.0.3</version>
         </dependency>
-<!--        <dependency>-->
-<!--            <groupId>org.springframework.boot</groupId>-->
-<!--            <artifactId>spring-boot-dependencies</artifactId>-->
-<!--		    <version>4.1.1</version>-->
-<!--            <type>pom</type>-->
-<!--        </dependency>-->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-configuration-processor</artifactId>
@@ -280,21 +255,7 @@
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
-<!--            <exclusions>-->
-<!--                <exclusion>-->
-<!--                    <groupId>org.springframework.boot</groupId>-->
-<!--                    <artifactId>spring-boot-starter-logging</artifactId>-->
-<!--                </exclusion>-->
-<!--                <exclusion>-->
-<!--                	<groupId>jakarta.annotation</groupId>-->
-<!--                	<artifactId>jakarta.annotation-api</artifactId>-->
-<!--                </exclusion>-->
-<!--            </exclusions>-->
         </dependency>
-<!--        <dependency>-->
-<!--            <groupId>org.springframework.boot</groupId>-->
-<!--            <artifactId>spring-boot-starter-log4j2</artifactId>-->
-<!--        </dependency>-->
         <dependency>
            <groupId>org.springframework.boot</groupId>
            <artifactId>spring-boot-starter-flyway</artifactId>
@@ -323,7 +284,6 @@
 		</dependency>
 
 		<!-- Springdoc OpenAPI-->
-		<!-- Note: No compatibility with versions > 2.8.5. Check API model constraints!-->
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
@@ -359,11 +319,6 @@
 			<groupId>com.fasterxml.jackson.dataformat</groupId>
 			<artifactId>jackson-dataformat-xml</artifactId>
 		</dependency>
-<!--         <dependency>-->
-<!--           <groupId>org.n52.jackson</groupId>-->
-<!--           <artifactId>jackson-datatype-jts</artifactId>-->
-<!--           <version>1.2.10</version>-->
-<!--         </dependency>-->
          <dependency>
            <groupId>org.mapstruct</groupId>
            <artifactId>mapstruct</artifactId>
@@ -372,8 +327,19 @@
         <dependency>
            <groupId>org.flywaydb</groupId>
            <artifactId>flyway-core</artifactId>
-        </dependency>
-        <dependency>
+		</dependency>
+		<!-- TODO: check again after prov update -->
+		<dependency>
+			<groupId>org.apache.jena</groupId>
+			<artifactId>jena-core</artifactId>
+			<version>6.3.0</version>
+		</dependency>
+		<dependency>
+			<groupId>org.codehaus.plexus</groupId>
+			<artifactId>plexus-utils</artifactId>
+			<version>3.7.0</version>
+		</dependency>
+		<dependency>
            <groupId>org.flywaydb</groupId>
            <artifactId>flyway-database-postgresql</artifactId>
 		</dependency>
@@ -386,33 +352,7 @@
            <groupId>org.springframework.boot</groupId>
            <artifactId>spring-boot-starter-test</artifactId>
            <scope>test</scope>
-         </dependency>         
-<!--         <dependency>-->
-<!--          <groupId>org.testcontainers</groupId>-->
-<!--          <artifactId>testcontainers-junit-jupiter</artifactId>-->
-<!--          <scope>test</scope>-->
-<!--          <exclusions>-->
-<!--          	<exclusion>-->
-<!--          		<groupId>org.jetbrains</groupId>-->
-<!--          		<artifactId>annotations</artifactId>-->
-<!--          	</exclusion>-->
-<!--          </exclusions>-->
-<!--         </dependency>-->
-<!--         <dependency>-->
-<!--           <groupId>org.testcontainers</groupId>-->
-<!--           <artifactId>testcontainers-postgresql</artifactId>-->
-<!--           <scope>test</scope>-->
-<!--         </dependency>-->
-<!--         <dependency>-->
-<!--           <groupId>org.testcontainers</groupId>-->
-<!--           <artifactId>testcontainers-spock</artifactId>-->
-<!--           <scope>test</scope>-->
-<!--         </dependency>-->
-<!--         <dependency>-->
-<!--           <groupId>org.testcontainers</groupId>-->
-<!--           <artifactId>testcontainers-mockserver</artifactId>-->
-<!--           <scope>test</scope>-->
-<!--         </dependency>-->
+         </dependency>
          <dependency>
            <groupId>org.junit.platform</groupId>
            <artifactId>junit-platform-launcher</artifactId>
