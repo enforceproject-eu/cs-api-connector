@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
   push:
     branches: [ main ]
+    tags:
+      - "v*.*.*"
   pull_request: 
     branches: [ main ]
-  tags:
-    - "v*.*.*"
 env:
   BUILD_CONTEXT: ./
   IMAGE_AUTHORS: https://52North.org/
