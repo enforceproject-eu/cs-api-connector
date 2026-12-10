@@ -5,7 +5,8 @@ on:
     branches: [ main ]
   pull_request: 
     branches: [ main ]
-    
+  tags:
+    - "v*.*.*"
 env:
   BUILD_CONTEXT: ./
   IMAGE_AUTHORS: https://52North.org/
@@ -67,7 +68,6 @@ jobs:
             "org.opencontainers.image.description=${{ env.IMAGE_DESCRIPTION }}"
             "org.opencontainers.image.title=${{ env.IMAGE_TITLE }}"
             "org.opencontainers.image.licenses=${{ env.IMAGE_LICENSES }}"
-            "org.opencontainers.image.version=1.0.0"
           tags: |
             type=ref,event=branch
             type=ref,event=tag
